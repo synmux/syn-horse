@@ -1,2 +1,5 @@
 _design-system/**
+pnpm-lock.yaml
+worker-configuration.d.ts
+
 
