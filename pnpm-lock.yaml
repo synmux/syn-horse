@@ -289,8 +289,8 @@ importers:
         specifier: ^26.6.11
         version: 26.6.11
       ctx7:
-        specifier: ^0.12.2
-        version: 0.12.2(@types/node@26.6.11)
+        specifier: ^0.13.1
+        version: 0.13.1(@types/node@26.6.11)
       drizzle-kit:
         specifier: ^0.31.11
         version: 0.31.11
@@ -4664,8 +4664,8 @@ packages:
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
 
-  ctx7@0.12.2:
-    resolution: {integrity: sha512-HSq+MW5lLbDxcnKx7aloyFVoV5SZ97WTnuwJBXzMgbOnSoleqlrSF5E2OTrq3S3k6zytwuty22BwIV2PblDSKw==}
+  ctx7@0.13.1:
+    resolution: {integrity: sha512-KZkYHp5qPnRwmuecnGpsN50nlvPU3zE/phs0DK4bhGSzsaVBYCtMdM+AaG4Kgr56iG+jEJt4/Tvkh7kRG5Y/4w==}
     engines: {node: '>=22.13.0'}
     hasBin: true
 
@@ -12904,7 +12904,7 @@ snapshots:
 
   csstype@3.2.4: {}
 
-  ctx7@0.12.2(@types/node@26.6.11):
+  ctx7@0.13.1(@types/node@26.6.11):
     dependencies:
       '@inquirer/prompts': 8.8.1(@types/node@26.6.11)
       boxen: 9.0.0
