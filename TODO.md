@@ -16,6 +16,8 @@
 - [ ] RSS feed at `/feed.xml` - currently linked from the home and blog footers but returns 404. Wants a `server/routes/feed.xml.ts` reading from a `queryCollection`. **(designed & independently reviewed - full spec in `APP.md` §15; ready to implement)**
 - [ ] review `PUBSUB.md` (2026-07-02) and pick a websocket transport for the digital signage device - recommended: dedicated realtime worker + hibernating durable object; build `/api/signage/state` with `ETag` first whichever option wins
 - [ ] mobile breakpoints - the source design ships no `@media` queries; some headings overflow narrow viewports
+- [ ] give the terminal card (`server/utils/terminal-card.ts`, served to `curl syn.horse`) and `@synmux/npm` one source for the links. they are copies today; the package's readme already plans to fetch its links from the site, which could serve them as json
+- [ ] update the easter-egg note in `AGENTS.md`: `/ssh`, `/gpg`, `/sudo` and `/wg` have been served straight from `public/` since 3384166, not 301'd to public.syn.horse. the terminal card's legend relies on them answering a plain `curl` with no `-L`
 
 ## review recommendations (2026-05-09)
 
@@ -60,6 +62,7 @@
 - [ ] make `/projects` cards actual links when `url` is present; right now they show a URL and hover like cards, but there is no navigation target.
 - [ ] make the `/cv` action buttons real links/actions or remove the button affordance. `download pdf`, `linkedin`, and `email for full ref list` currently do nothing.
 - [ ] make the Konami key listener ignore inputs, textareas, selects, and contenteditable elements so typing in `/panic` cannot trigger the sequence.
+- [ ] fix the mastodon link in `app/data/social.ts`: it points at `basilisk.gallery/@dave`, while `@synmux/npm`, the terminal card and the `rel="me"` links all use `basilisk.gallery/@syn`
 - [ ] show the actual requested path in the 404 console instead of the placeholder `/this-route` / `/this-page-does-not-exist`.
 - [ ] review nav/statusbar behaviour at narrow widths. The sticky status bar and full nav tab row may need horizontal collapse before the larger page heading fixes are done.
 - [ ] add responsive rules for the main two-column layouts: home portrait grid, contact grid, project grid, blog row grid, domain rows, and CV role/talk rows.
