@@ -10,10 +10,12 @@ mqtt:
       in:
         commands: commands
   host: broker.hivemq.com
+  ca: https://test.mosquitto.org/ssl/mosquitto.org.crt
   ports:
     tcp:
       plaintext: 1883
       tls: 8883
     ws:
-      plaintext: 8000
-      tls: 8884
+      plaintext: 8080
+      tls: 8081
+
