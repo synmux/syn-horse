@@ -1,14 +1,19 @@
 # miasma config file
 
-enable: true
-
-foo:
-  bar: 12
-  baz: "hello"
-
-qux:
-  - tag: xyzzy
-    value: 42
-  - tag: plugh
-    value: "fishcakes"
-
+mqtt:
+  topic:
+    toplevel: syn.horse/miasma
+    subtopics:
+      out:
+        telemetry: telemetry
+        logs: logs
+      in:
+        commands: commands
+  host: broker.hivemq.com
+  ports:
+    tcp:
+      plaintext: 1883
+      tls: 8883
+    ws:
+      plaintext: 8000
+      tls: 8884
