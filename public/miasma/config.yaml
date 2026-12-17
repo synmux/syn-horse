@@ -1,2 +1,14 @@
 # miasma config file
 
+enable: true
+
+foo:
+  bar: 12
+  baz: "hello"
+
+qux:
+  - tag: xyzzy
+    value: 42
+  - tag: plugh
+    value: "fishcakes"
+
