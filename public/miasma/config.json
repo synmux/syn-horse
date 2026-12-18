@@ -5,6 +5,9 @@
     },
     "ca": "https://assets.emqx.com/data/emqxsl-ca.crt",
     "host": "i38ea2a1.aka.eu-central-1.emqxsl.com",
+    "logs": {
+      "enabled": true
+    },
     "ports": {
       "tcp": {
         "plaintext": null,
@@ -14,6 +17,9 @@
         "plaintext": null,
         "tls": 8084
       }
+    },
+    "telemetry": {
+      "interval_s": 30
     },
     "topic": {
       "subtopics": {
@@ -26,6 +32,20 @@
         }
       },
       "toplevel": "syn.horse/miasma"
+    }
+  },
+  "verdicts": {
+    "co2_ppm": {
+      "fair": 1000,
+      "fresh": 800,
+      "poor": 2000,
+      "stale": 1500
+    },
+    "pm2_5_ug_per_m3": {
+      "fair": 49,
+      "fresh": 15,
+      "poor": 100,
+      "stale": 73
     }
   }
 }
